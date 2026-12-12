@@ -2,24 +2,20 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
-<title>Little Notes</title>
-<meta name="description" content="Piano, guitar and songs for little musicians aged 4 to 8. Free, no ads, works offline.">
-<meta name="theme-color" content="#7c5cff">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Little Notes">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Little Notes is now part of Curious Minds</title>
+<meta http-equiv="refresh" content="0; url=../curious-minds/music/">
+<link rel="canonical" href="../curious-minds/music/">
+<style>body{font-family:system-ui,sans-serif;text-align:center;padding:48px 20px;color:#333}a{color:#7c5cff;font-weight:700}</style>
 </head>
 <body>
-<div class="clouds" aria-hidden="true"><i></i><i></i><i></i></div>
-<main id="app"></main>
-<noscript><p style="padding:20px;font:18px sans-serif">Little Notes needs JavaScript turned on.</p></noscript>
-<script src="core.js"></script>
-<script src="app.js"></script>
+<p style="font-size:48px;margin:0">🎵</p>
+<h1>Little Notes has moved</h1>
+<p>It is now the Music Studio inside <b>Curious Minds</b>. Your music progress comes with you.</p>
+<p><a href="../curious-minds/music/">Open Music Studio</a></p>
+<script>
+if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations().then(function (rs) { rs.forEach(function (r) { if (r.scope.indexOf('/little-notes/') > -1) r.unregister(); }); }).catch(function () {});
+location.replace('../curious-minds/music/' + location.hash);
+</script>
 </body>
 </html>
